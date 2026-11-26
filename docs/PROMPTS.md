@@ -37,6 +37,40 @@
 
 ---
 
+## 5. 让另一个环境的 agent 上报项目档案
+
+贴给别的 WorkBuddy 窗口、Codex、Cursor 用。**它只需要写自己那个项目文件，不碰汇总文件。**
+
+> 你现在负责的项目，把信息上报到我的记忆仓库，供以后所有 agent 读取。
+>
+> 仓库路径：`D:/work-memory`
+>
+> **第一步，先读规则**：
+> 1. `D:/work-memory/AGENTS.md`
+> 2. `D:/work-memory/docs/projects/README.md`
+> 3. `D:/work-memory/docs/projects/_template.md`
+>
+> **第二步，写档案**：照 `_template.md` 的结构，创建或更新 `D:/work-memory/docs/projects/<项目名>.md`。
+> 项目名用你当前工作目录的文件夹名，小写。
+>
+> **要求**：
+> - 只写结论。不写过程、不写「已完成」清单、不贴代码、不贴报错原文
+> - 「红线」和「已知坑」两节最重要，写清楚什么绝对不能动、踩过什么坑
+> - 读不到的信息就写「未知」，**不要编**
+> - 禁止写入任何密钥、令牌、手机号、客户姓名、内部报价
+>
+> **第三步，推送**（必须用这个脚本，直接 `git push` 会报 `Repository Not Found`）：
+> ```bash
+> cd D:/work-memory
+> ./scripts/cnb-git.sh pull --rebase origin main
+> git add -A && git commit -m "project: <项目名> 档案"
+> ./scripts/cnb-git.sh push
+> ```
+>
+> **不要修改** `STATE.md`、`PROJECTS.md`、`CODEMAP.md`、`DECISIONS.md`、`AGENTS.md`。这些是汇总文件，由人合并。
+
+---
+
 ## 什么时候**不用**说交接
 
 下面三种情况直接跳过，不要污染文档：
