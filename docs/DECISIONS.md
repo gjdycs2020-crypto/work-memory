@@ -6,6 +6,14 @@
 
 ---
 
+## 2026-11-26 CNB 推送必须走 Bearer 认证
+
+- **决策**：所有对 CNB 的 git 操作统一走 `scripts/cnb-git.sh`，不用标准 git 凭证
+- **原因**：CNB 的 git 服务只接受 `Authorization: Bearer`。标准 git 的 Basic 认证会被当作匿名请求，私有仓库返回 `Repository Not Found`。**报的是 404 不是 403，极易误判成「仓库不存在」**
+- **实测对比**：同一个 access_token，Basic 方式 404，Bearer 方式 200，一次成功
+- **否决方案**：Git Credential Manager（存的是 Basic 格式）、`cnb git-credential` 官方助手（同样输出 Basic，实测无效）
+- **注意**：access_token 有效期约 5 小时。脚本每次运行前会调 `cnb status` 触发自动续期，**不要把 token 手工写进 .git/config**
+
 ## 2026-11-26 用蒸馏文档替代原始对话推送
 
 - **决策**：跨 agent 的上下文交接，采用结构化蒸馏文档（`AGENTS.md` + `docs/`），不推送原始对话记录

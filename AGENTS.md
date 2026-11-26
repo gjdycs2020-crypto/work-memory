@@ -55,6 +55,19 @@
 
 ---
 
+## 仓库运维
+
+推送必须用包装脚本，原因见 `docs/DECISIONS.md`：
+
+```bash
+./scripts/cnb-git.sh push
+./scripts/cnb-git.sh fetch
+```
+
+直接 `git push` 会返回 `Repository Not Found`。**这不是仓库不存在，是认证方式不对**，别去 CNB 后台查仓库。
+
+---
+
 ## 禁止
 
 1. 不得写入任何凭证、密钥、手机号、客户信息、内部报价

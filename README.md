@@ -24,6 +24,14 @@ memory/
   YYYY-MM-DD.md      每日流水，只记结论
 ```
 
+## 推送方式
+
+```bash
+./scripts/cnb-git.sh push
+```
+
+CNB 的 git 只接受 Bearer 认证，直接 `git push` 会报 `Repository Not Found`（实际是认证问题，不是仓库不存在）。详见 `docs/DECISIONS.md`。
+
 ## 不入库的内容
 
 原始对话记录、密钥凭证、WorkBuddy 本地会话缓存。原因见 `docs/DECISIONS.md` 第一条。
