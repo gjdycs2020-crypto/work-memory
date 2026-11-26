@@ -20,6 +20,7 @@ docs/
   STATE.md           当前状态
   DECISIONS.md       决策日志（含否决方案）
   CODEMAP.md         文件地图与影响范围
+  PROMPTS.md         提示词模板（开场/交接/里程碑）
 memory/
   YYYY-MM-DD.md      每日流水，只记结论
 ```
