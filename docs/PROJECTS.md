@@ -4,7 +4,7 @@
 > 路径以本机实际扫描为准，`D:/FengKeFu` 与 `D:/fengkefu` 是同一目录（Windows 不区分大小写）。
 > 最后更新：2026-11-26
 
-## 已建档（9 个）
+## 已建档（10 个）
 
 | 项目 | 一句话说明 | 技术形态 | 代码路径 | 档案 |
 |---|---|---|---|---|
@@ -12,7 +12,8 @@
 | 千牛自动回复（C#） | 关键词→话术→发回，做成安装包给客服 | C# | `D:/千牛智能机器人/QnAutoReply` | [qn-autoreply.md](projects/qn-autoreply.md) |
 | **千牛聊天记录采集** | **采千牛客服真实对话做留资统计 + 训练素材** | **Python + Chrome CDP 9333 + mtop 接口** | **本机无代码，CNB `qianniu-capture`** | [qianniu-capture.md](projects/qianniu-capture.md) |
 | 店小蜜问答采集 | 采店小蜜后台问答对做训练集 | Python + CDP 9333 | `F:/各渠道运营整理/天猫旗舰店/店小蜜` | [dianxiaomi-capture.md](projects/dianxiaomi-capture.md) |
-| 万相台优化助手 | 阿里万相台投放数据优化 | 浏览器插件 | `E:/wanxiangtai-plugin` | [wanxiangtai-plugin.md](projects/wanxiangtai-plugin.md) |
+| 万相台优化助手 | 阿里万相台投放数据看板 + 操作记录 | Chrome 扩展 + Node 本地服务 | `E:/wanxiangtai-plugin`（台账在 `D:/WorkBuddy/2026-09-07-15-51-05`） | [wanxiangtai-plugin.md](projects/wanxiangtai-plugin.md) |
+| **阿里妈妈线索监控** | **盯三店铺新线索，抓手机号明文推企微** | **Python + Chromium + 阿里云服务器** | **资料库附件 zip + 服务器 `/opt/alimama-bot`** | [alimama-lead-monitor.md](projects/alimama-lead-monitor.md) |
 | 运营部月度汇报 PPT | 脚本生成 PPT，含业务叙事方法 | Node + pptxgenjs + Python | 技能 `monthly-report-ppt`，产出 `F:/各渠道运营整理/淘宝/周报月报/月报` | [monthly-report-ppt.md](projects/monthly-report-ppt.md) |
 | 赢战AI | 淘宝 AI 电商运营培训，四天课程，已发布在线 | 网页 + 课件 | `E:/赢战AI` | [yingzhan-ai.md](projects/yingzhan-ai.md) |
 | 成都中考体育 | 市场洞察与运营方案，网页版 PPT | 网页 + 生成脚本 | `E:/成都中考体育` | [chengdu-zhongkao-tiyu.md](projects/chengdu-zhongkao-tiyu.md) |
@@ -56,6 +57,18 @@
 
 - 月度汇报 PPT 与 `F:/各渠道运营整理/淘宝/周报月报/` 数据同源
 - 每月绩效核对的数据源 `F:/CRM/数据导出` 与店小蜜无关，别混
+
+**阿里妈妈 / 万相台：两个项目，别混**
+
+| | 万相台优化助手 | 阿里妈妈线索监控 |
+|---|---|---|
+| 目的 | 看投放数据、记操作、算效果 | 抓客户电话号码推微信 |
+| 形态 | Chrome 扩展 + Node 本地服务 | Python + 服务器 systemd 服务 |
+| 数据 | 计划/单元/关键词/地域报表 | 线索列表 + 手机号明文 |
+| 跑在哪 | 你的电脑 | 阿里云轻量服务器（24 小时） |
+
+- 两者都访问阿里妈妈后台，但**代码零共用、目的完全不同**
+- 万相台台账目录里的 `阿里妈妈-全站接口总纲.md` 等文档是给插件用的，**不属于线索监控项目**
 
 ---
 
