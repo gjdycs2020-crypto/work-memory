@@ -4,7 +4,7 @@
 > 路径以本机实际扫描为准，`D:/FengKeFu` 与 `D:/fengkefu` 是同一目录（Windows 不区分大小写）。
 > 最后更新：2026-11-26
 
-## 已建档（10 个）
+## 已建档（11 个）
 
 | 项目 | 一句话说明 | 技术形态 | 代码路径 | 档案 |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@
 | 赢战AI | 淘宝 AI 电商运营培训，四天课程，已发布在线 | 网页 + 课件 | `E:/赢战AI` | [yingzhan-ai.md](projects/yingzhan-ai.md) |
 | 成都中考体育 | 市场洞察与运营方案，网页版 PPT | 网页 + 生成脚本 | `E:/成都中考体育` | [chengdu-zhongkao-tiyu.md](projects/chengdu-zhongkao-tiyu.md) |
 | 每月绩效核对 | 提成逐笔核对，出纳漏算追加 | Python + Excel（技能） | 技能 `commission-reconcile`，数据 `F:/CRM/数据导出` | [commission-reconcile.md](projects/commission-reconcile.md) |
+| 跨境电商出口税务合规 | 出口报关选型 + 退税咨询，业务知识资产 | 文档型（非代码） | `D:/WorkBuddy/2026-11-19-13-17-46` | [cross-border-tax.md](projects/cross-border-tax.md) |
 
 ## 暂不建档（用户 2026-11-26 明确说「先不管」）
 
