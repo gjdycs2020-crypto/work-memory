@@ -28,10 +28,16 @@ memory/
 ## 推送方式
 
 ```bash
-./scripts/cnb-git.sh push
+./scripts/push-all.sh          # 推 CNB + GitHub（推荐）
+./scripts/cnb-git.sh push      # 只推 CNB
 ```
 
-CNB 的 git 只接受 Bearer 认证，直接 `git push` 会报 `Repository Not Found`（实际是认证问题，不是仓库不存在）。详见 `docs/DECISIONS.md`。
+| 远端 | 地址 | 认证 |
+|---|---|---|
+| `origin` | `https://cnb.cool/zhumeng-2026/work-memory.git` | 只认 Bearer，走 `scripts/cnb-git.sh` |
+| `github` | `https://github.com/zhumeng2026/work-memory.git` | Windows 凭证管理器已存账号 `zhumeng2026` 的凭证，直接 `git push github main` |
+
+CNB 直接 `git push` 会报 `Repository Not Found`（实际是认证问题，不是仓库不存在）。详见 `docs/DECISIONS.md`。
 
 ## 不入库的内容
 

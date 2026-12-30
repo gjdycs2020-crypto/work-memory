@@ -62,11 +62,13 @@
 推送必须用包装脚本，原因见 `docs/DECISIONS.md`：
 
 ```bash
-./scripts/cnb-git.sh push
-./scripts/cnb-git.sh fetch
+./scripts/push-all.sh          # 推 CNB + GitHub（推荐）
+./scripts/push-all.sh fetch    # 两个远端都 fetch
+./scripts/cnb-git.sh push      # 只推 CNB
 ```
 
-直接 `git push` 会返回 `Repository Not Found`。**这不是仓库不存在，是认证方式不对**，别去 CNB 后台查仓库。
+- CNB（`origin`）：直接 `git push` 会返回 `Repository Not Found`。**这不是仓库不存在，是认证方式不对**，别去 CNB 后台查仓库
+- GitHub（`github`，私有 `zhumeng2026/work-memory`）：走 Windows 凭证管理器已存凭证，直接 `git push github main`
 
 ---
 
