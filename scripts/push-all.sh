@@ -8,7 +8,7 @@
 #
 # 说明：
 #   - CNB 只认 Bearer，必须经 cnb-git.sh
-#   - GitHub 走 Windows 凭证管理器里已存的 zhumeng2026 凭证，直接 git 即可
+#   - GitHub 走 GCM 缓存账号 gjdycs2020-crypto 的凭据，直接 git 即可
 #   - GitHub 失败不阻塞 CNB：先推 CNB，再尝试 GitHub，最后汇报两边结果
 #
 set -u

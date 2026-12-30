@@ -68,7 +68,7 @@
 ```
 
 - CNB（`origin`）：直接 `git push` 会返回 `Repository Not Found`。**这不是仓库不存在，是认证方式不对**，别去 CNB 后台查仓库
-- GitHub（`github`，私有 `zhumeng2026/work-memory`）：走 Windows 凭证管理器已存凭证，直接 `git push github main`
+- GitHub（`github`，私有 `gjdycs2020-crypto/work-memory`）：GCM 已缓存该账号凭据，直接 `git push github main`
 
 ---
 

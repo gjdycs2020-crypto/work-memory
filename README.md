@@ -35,7 +35,7 @@ memory/
 | 远端 | 地址 | 认证 |
 |---|---|---|
 | `origin` | `https://cnb.cool/zhumeng-2026/work-memory.git` | 只认 Bearer，走 `scripts/cnb-git.sh` |
-| `github` | `https://github.com/zhumeng2026/work-memory.git` | Windows 凭证管理器已存账号 `zhumeng2026` 的凭证，直接 `git push github main` |
+| `github` | `https://github.com/gjdycs2020-crypto/work-memory.git` | GCM 已缓存账号 `gjdycs2020-crypto` 的凭据，直接 `git push github main` |
 
 CNB 直接 `git push` 会报 `Repository Not Found`（实际是认证问题，不是仓库不存在）。详见 `docs/DECISIONS.md`。
 
