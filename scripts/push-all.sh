@@ -26,7 +26,7 @@ if [ "$ACTION" = "fetch" ]; then
 fi
 
 echo "=== 1/2 推送 CNB ==="
-if ./scripts/cnb-git.sh push; then
+if ./scripts/cnb-git.sh push origin main; then
   echo "[OK] CNB 已推送"
 else
   echo "[失败] CNB 推送失败"
