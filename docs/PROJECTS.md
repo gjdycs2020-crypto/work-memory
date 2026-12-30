@@ -2,13 +2,13 @@
 
 > 本表是索引，详细内容在各档案文件里。
 > 路径以本机实际扫描为准，`D:/FengKeFu` 与 `D:/fengkefu` 是同一目录（Windows 不区分大小写）。
-> 最后更新：2026-11-26
+> 最后更新：2026-12-30
 
-## 已建档（11 个）
+## 已建档（12 个）
 
 | 项目 | 一句话说明 | 技术形态 | 代码路径 | 档案 |
 |---|---|---|---|---|
-| 千牛 AI 客服 | 淘宝客服自动回复 + 留资引导，UIA 底层已封版 | Python 3.14 + UIA | `D:/FengKeFu` | [fengkefu.md](projects/fengkefu.md) |
+| 千牛 / 闲鱼 AI 客服（蜂客服） | 客服自动回复 + 留资引导。**老线 0.2.28 在 `D:/FengKeFu`；新线 1.2.x / 2.0.x 在 `D:/FengKeFu-Next`** | Python + UIA / 独立工作台 | 两个目录，见档案 | [fengkefu.md](projects/fengkefu.md) |
 | 千牛自动回复（C#） | 关键词→话术→发回，做成安装包给客服 | C# | `D:/千牛智能机器人/QnAutoReply` | [qn-autoreply.md](projects/qn-autoreply.md) |
 | **千牛聊天记录采集** | **采千牛客服真实对话做留资统计 + 训练素材** | **Python + Chrome CDP 9333 + mtop 接口** | **本机无代码，CNB `qianniu-capture`** | [qianniu-capture.md](projects/qianniu-capture.md) |
 | 店小蜜问答采集 | 采店小蜜后台问答对做训练集 | Python + CDP 9333 | `F:/各渠道运营整理/天猫旗舰店/店小蜜` | [dianxiaomi-capture.md](projects/dianxiaomi-capture.md) |
@@ -19,6 +19,7 @@
 | 成都中考体育 | 市场洞察与运营方案，网页版 PPT | 网页 + 生成脚本 | `E:/成都中考体育` | [chengdu-zhongkao-tiyu.md](projects/chengdu-zhongkao-tiyu.md) |
 | 每月绩效核对 | 提成逐笔核对，出纳漏算追加 | Python + Excel（技能） | 技能 `commission-reconcile`，数据 `F:/CRM/数据导出` | [commission-reconcile.md](projects/commission-reconcile.md) |
 | 跨境电商出口税务合规 | 出口报关选型 + 退税咨询，业务知识资产 | 文档型（非代码） | `D:/WorkBuddy/2026-11-19-13-17-46` | [cross-border-tax.md](projects/cross-border-tax.md) |
+| WorkBuddy 自动签到与成长计划 | 每日签到 + 成长任务 + 连登保活 + 企微汇报 | WorkBuddy 技能 + CDP + Windows 计划任务 | `C:/Users/ASUS/.workbuddy/skills/wb-daily-checkin` | [wb-daily-checkin.md](projects/wb-daily-checkin.md) |
 
 ## 暂不建档（用户 2026-11-26 明确说「先不管」）
 
